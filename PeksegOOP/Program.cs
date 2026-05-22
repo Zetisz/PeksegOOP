@@ -27,6 +27,16 @@
 			Console.WriteLine(c1);
 			c2.Megkostol();
 			Console.WriteLine(c2);
+
+			List<IArlap> termekek = new List<IArlap>() { p1, p2, t1, t2, c1, c2 };
+			termekek.Add(new Kave(220, true));
+			termekek.Add(new Kave(220, false));
+			termekek.Add(new Kave(180, true));
+
+			foreach (var item in termekek)
+			{
+				Console.WriteLine(item);
+			}
 		}
     }
 }
